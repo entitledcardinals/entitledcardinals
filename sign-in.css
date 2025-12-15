@@ -1,0 +1,100 @@
+body{
+    padding: 0;
+    font-family: sans-serif;
+}
+
+nav{
+    justify-self: center;
+}
+
+.usericon{
+    margin: 80px;
+    justify-self: center;
+}
+
+.signup{
+    margin-left: 40%;
+}
+h2{
+    margin-left: 10px;
+    font-family: sans-serif;
+    font-size: large;
+    color: black;
+}
+
+.form{
+    justify-self: center;
+}
+
+.submit{
+    
+    width: 100%;
+}
+
+.h4{
+    margin-left: 38%;
+}
+
+#submit{
+    height: 40px;
+    width: 200px;
+    border: 0 ;
+    border-radius: 30px;
+    background-color: rgb(213, 211, 211);
+}
+
+
+.submit{
+    background-color: rgb(9, 9, 9);
+    color: white;
+    border: 1px;
+    border-radius: 30px;
+    margin: 10px;
+    height: 30px;
+    font-size: 14px;
+    font-weight: 790;
+    /* font-family: indira k; */
+
+}
+
+.submit:hover{
+    border: 1px, solid, black;
+    color: rgb(0, 0, 0);
+    background-color: white;
+}
+
+
+
+footer{
+    margin: 0;
+    padding: 10px;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+    justify-content: space-evenly;
+}
+
+
+.firstfooter{
+    margin: 20px;
+    padding: 10px;
+    color: white;
+    justify-items: center;
+}
+
+.footerinfo{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+
+.h4{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+#follow,h4{
+    text-align: center;
+    color: rgb(255, 255, 255);
+}

@@ -1,0 +1,130 @@
+body{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+
+
+nav{ 
+    padding: 0;
+    background-color:  rgb(255, 255, 255);
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+
+.logo{
+    width: 40%;
+    /* margin-top: 20px ; */
+    
+}
+.middle{
+    cursor: pointer;
+    padding: 10px;
+margin: 0;
+width: 25%;
+
+}
+
+.right{
+    display: flex;
+    justify-content: space-evenly;
+    width: 25%;
+    justify-content: end;
+}
+
+
+.products{
+    margin: 0px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    grid-template-columns: repeat(auto-fit, minmax(auto, 48%));
+    gap: 0 3%;
+}
+
+
+.product{
+    width: 100%;
+    display: flex;
+}
+
+.productcontainer{
+    padding: 10px;
+    width: 50%;
+    display: grid;
+    height: auto;
+    border-radius: 5px;
+
+}
+
+.btn-base-button{
+    background-color: rgb(9, 9, 9);
+    color: white;
+    border: 1px;
+    border-radius: 30px;
+    margin: 10px;
+    height: 30px;
+    font-size: 14px;
+    font-weight: 790;
+    /* font-family: indira k; */
+
+}
+
+.btn-base-button:hover{
+    border: 1px, solid, black;
+    color: rgb(0, 0, 0);
+    background-color: white;
+}
+
+
+
+.whatsapp-float{
+    position: fixed;
+    bottom: 50px;
+    right: 30px;
+    background-color: #25d366;
+    border-radius: 80px;
+    padding: 10px;
+    box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+    z-index: 100;
+}
+
+.whatsapp-float:hover{
+    border: 2 solid #25d366;
+}
+
+footer{
+    margin: 0;
+    padding: 0%;
+    color: rgb(255, 255, 255);
+    background-color: rgb(0, 0, 0);
+    justify-content: space-evenly;
+}
+
+
+.firstfooter{
+    margin: 20px;
+    padding: 10px;
+    color: white;
+    justify-items: center;
+}
+
+.footerinfo{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+
+
+.h4{
+    display: flex;
+    width: 100%;
+    justify-content: center;
+}
+
+#follow,h4{
+    text-align: center;
+    color: rgb(255, 255, 255);
+}
